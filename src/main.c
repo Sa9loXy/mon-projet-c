@@ -15,7 +15,7 @@ int main() {
     if (y != 0) {
         printf("Division : %d / %d = %.2f\n", x, y, division(x, y));
     } else {
-        printf("Division : Division par zero impossible\n");
+        printf("can't devide by 0\n");
     }
 
     printf("\n--- Test avec nouvelles valeurs ---\n");
