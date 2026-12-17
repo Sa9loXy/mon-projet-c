@@ -10,3 +10,11 @@ float division(int a, int b)
         return 0;
     return (float)a / b;
 }
+
+int puissance(int base, int exposant)
+{
+    int i, resultat = 1;
+    for (i = 0; i < exposant; i++)
+        resultat = resultat * base;
+    return resultat;
+}
